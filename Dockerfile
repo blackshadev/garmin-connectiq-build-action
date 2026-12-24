@@ -1,4 +1,4 @@
-FROM ghcr.io/blackshadev/garmin-connectiq-tools:9.3.0
+FROM ghcr.io/blackshadev/garmin-connectiq-tools:9.3.1
 
 COPY ./test.sh /connectiq/bin
 
